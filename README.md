@@ -1,177 +1,154 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Sougata+Nandi;AI%2FML+Engineer+in+the+Making;Backend+Developer;Building+Things+That+Actually+Work+%F0%9F%9A%80" alt="Typing SVG" />
+# Sougata Nandi
 
-<br>
+### AI/ML Engineer in Progress · Backend Developer · Problem Solver
 
-<a href="https://github.com/sougatanandi2007-maker">
-<img src="https://komarev.com/ghpvc/?username=sougatanandi2007-maker&label=Profile%20Views&color=0891b2&style=flat-square" />
-</a>
+Building practical software at the intersection of **Machine Learning, Backend Engineering, and Data Systems.**
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a B.Tech Computer Science & Engineering (AI/ML) student who enjoys building things with code and figuring out how they work behind the scenes.
-
-My main interests are **Artificial Intelligence, Machine Learning, Backend Development, APIs, and data-driven applications**. I enjoy taking an idea, turning it into a working prototype, and learning from everything that breaks along the way.
-
-Currently focused on becoming stronger at backend engineering while continuing to explore AI/ML and building practical projects.
-
----
-
-## 🚀 Currently Working On
-
-- 🤖 AI/ML projects and intelligent applications
-- 🧠 Machine Learning models for real-world prediction
-- ⚙️ Backend development and REST APIs
-- 🔌 Integrating ML models into backend applications
-- 🔬 Data processing and predictive systems
-- 🚀 Experimental projects and hackathon ideas
-
----
-
-## 📚 Currently Learning
-
-- 🐍 Advanced Python & Backend Development
-- ⚡ FastAPI & REST API Development
-- 🤖 Machine Learning & AI
-- 🗄️ Database Design & Management
-- 🚀 Model Deployment & Production-ready ML Systems
-- 🧠 Data Structures & Algorithms
-- ☁️ Cloud & DevOps Fundamentals
-
----
-
-## 🤝 Open To Collaborate On
-
-- 🤖 AI/ML projects
-- ⚙️ Backend & REST API projects
-- 🧠 Machine Learning applications
-- 🔬 Data-driven systems
-- 🚀 Hackathon projects
-- 💡 Open-source projects
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-
-<a href="https://www.python.org/">
-<img src="https://skillicons.dev/icons?i=python" width="55"/>
-</a>
-
-<a href="https://www.java.com/">
-<img src="https://skillicons.dev/icons?i=java" width="55"/>
-</a>
-
-<a href="https://en.cppreference.com/w/c">
-<img src="https://skillicons.dev/icons?i=c" width="55"/>
-</a>
-
-<a href="https://git-scm.com/">
-<img src="https://skillicons.dev/icons?i=git" width="55"/>
-</a>
-
-<a href="https://code.visualstudio.com/">
-<img src="https://skillicons.dev/icons?i=vscode" width="55"/>
-</a>
-
-<a href="https://fastapi.tiangolo.com/">
-<img src="https://skillicons.dev/icons?i=fastapi" width="55"/>
-</a>
-
-<a href="https://flask.palletsprojects.com/">
-<img src="https://skillicons.dev/icons?i=flask" width="55"/>
-</a>
-
-<a href="https://www.mongodb.com/">
-<img src="https://skillicons.dev/icons?i=mongodb" width="55"/>
-</a>
-
-<a href="https://www.mysql.com/">
-<img src="https://skillicons.dev/icons?i=mysql" width="55"/>
-</a>
-
-<a href="https://www.figma.com/">
-<img src="https://skillicons.dev/icons?i=figma" width="55"/>
-</a>
-
-</p>
-
-<p align="center">
-
-<a href="https://huggingface.co/">
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</a>
-
-<a href="https://render.com/">
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-</a>
-
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
+<br/>
 
 <a href="https://github.com/sougatanandi2007-maker">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://komarev.com/ghpvc/?username=sougatanandi2007-maker&style=flat-square&color=0891b2&label=PROFILE+VIEWS" />
 </a>
 
 <a href="https://www.linkedin.com/in/sougata-nandi-483b45401">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/reozaky___sn">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="mailto:sougata.nandi2007@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
 </a>
 
+</div>
+
+---
+
+## About
+
+I'm a Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning**, interested in understanding how intelligent systems are built, deployed, and scaled.
+
+My interests go beyond training models. I enjoy working across the entire engineering process — from data processing and model development to API design, backend architecture, and deployment.
+
+I believe in learning by building, understanding the engineering decisions behind a system, and continuously improving through experimentation.
+
+- Focus: Machine Learning, Deep Learning & Backend Engineering
+- Currently building: **DataSentinel**
+- Interested in: ML systems, data engineering & intelligent applications
+- Goal: Build reliable, practical software that solves real problems.
+
+---
+
+## Featured Work
+
+### DataSentinel
+**Intelligent CSV Profiling & Data Analysis Platform**
+
+Currently developing a data profiling platform designed to analyze datasets, extract meaningful insights, and build towards intelligent data understanding.
+
+- Backend architecture using FastAPI.
+- MongoDB-based dataset and profiling-run management.
+- Data processing and statistical profiling with Pandas.
+- Exploring ML-based semantic data type detection.
+- Designed with future incremental profiling capabilities in mind.
+
+`Python` `FastAPI` `MongoDB` `Pandas` `Scikit-learn`
+
+### Mythora
+**AI-Powered Interactive Storytelling Platform**
+
+Grand Winner — GeNarrative Clash 2026.
+
+Worked with Team Elites on an AI-powered storytelling platform focused on maintaining narrative continuity and building intelligent story universes.
+
+Explored approaches to persistent universe memory, relationship tracking, and reducing repeated LLM calls through structured information extraction.
+
+---
+
+## Technical Skills
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql" />
+</p>
+
+**Machine Learning & Data Science**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+</p>
+
+**Tools & Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## Current Focus
+
+I'm continuously working on improving my engineering fundamentals and practical development skills.
+
+| Area | Focus |
+|---|---|
+| Machine Learning | Model development, experimentation & evaluation |
+| Deep Learning | Neural networks and PyTorch |
+| Backend Engineering | FastAPI, API architecture & authentication |
+| Databases | SQL, MongoDB & data modelling |
+| Problem Solving | Data Structures & Algorithms |
+| Engineering | Docker, deployment & maintainable code |
+
+---
+
+## GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sougatanandi2007-maker&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sougatanandi2007-maker&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sougatanandi2007-maker&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sougatanandi2007-maker&layout=compact&theme=transparent&hide_border=true&langs_count=6" />
 
-<br><br>
+<br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sougatanandi2007-maker&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sougatanandi2007-maker&theme=transparent&hide_border=true" />
 
 </div>
 
 ---
 
-## 🐍 My Contributions
+## Beyond Coding
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sougatanandi2007-maker/sougatanandi2007-maker/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-
-</div>
+- I enjoy understanding the mathematics and logic behind Machine Learning.
+- I like experimenting with different approaches rather than blindly following implementations.
+- I enjoy participating in hackathons and collaborating on challenging ideas.
+- I believe consistency and meaningful contributions matter more than chasing technologies.
 
 ---
 
-## ⚡ A Little More About Me
+## Let's Connect
 
-```text
-🌱 Always learning
-🧠 Always experimenting
-💻 Always building
-🔍 Always curious about how things work
-🚀 Always looking for the next challenge
-☕ Occasionally powered by caffeine
+I'm always interested in discussing Machine Learning, Backend Engineering, interesting technical ideas, and open-source collaboration.
+
+<div align="center">
+
+<a href="https://github.com/sougatanandi2007-maker">GitHub</a> ·
+<a href="https://www.linkedin.com/in/sougata-nandi-483b45401">LinkedIn</a> ·
+<a href="https://www.instagram.com/reozaky___sn">Instagram</a> ·
+<a href="mailto:sougata.nandi2007@gmail.com">Email</a>
+
+<br/><br/>
+
+**Building. Experimenting. Improving.**
+
+</div>
