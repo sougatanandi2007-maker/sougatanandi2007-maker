@@ -4,17 +4,9 @@
 
 Building intelligent systems, exploring Machine Learning, and engineering practical software solutions.
 
-\<p align="center">
-&#x20; \<a href="[https://komarev.com/ghpvc/?username=sougatanandi2007-maker](https://komarev.com/ghpvc/?username=sougatanandi2007-maker)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=sougatanandi2007-maker&style=flat-square&color=0891b2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sougatanandi2007-maker\&style=flat-square\&color=0891b2\&label=PROFILE+VIEWS)" alt="Profile Views"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/sougata-nandi-483b45401](https://www.linkedin.com/in/sougata-nandi-483b45401)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:sougata.nandi2007\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=sougatanandi2007-maker&style=flat-square&color=0891b2&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sougata-nandi-483b45401)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sougata.nandi2007@gmail.com)
 
 ---
 
@@ -104,46 +96,66 @@ An AI-driven mine safety system designed to predict potential hazards, digitally
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java"/>
-&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" alt="C"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 ### Backend & Databases
 
-\<p>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>   \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)" alt="Flask"/>   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB"/>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/> \</p>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Machine Learning & Data Science
 
-\<p>   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)" alt="PyTorch"/>   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>   \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" alt="Hugging Face"/> \</p>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ### Developer Tools & Platforms
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" alt="Docker"/>   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>   \<img src="[https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)" alt="Figma"/>   \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" alt="Render"/> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 ---
 
 ## Current Engineering Focus
 
-| Domain               | Areas of Interest                                 |
-| -------------------- | ------------------------------------------------- |
-| Machine Learning     | Model development, experimentation and evaluation |
-| Deep Learning        | Neural networks and PyTorch                       |
-| Backend Engineering  | FastAPI, REST APIs and authentication             |
-| Database Engineering | SQL, MongoDB and data modelling                   |
-| Problem Solving      | Data Structures and Algorithms                    |
-| Deployment           | Docker and application deployment                 |
+| Domain | Areas of Interest |
+|---|---|
+| Machine Learning | Model development, experimentation and evaluation |
+| Deep Learning | Neural networks and PyTorch |
+| Backend Engineering | FastAPI, REST APIs and authentication |
+| Database Engineering | SQL, MongoDB and data modelling |
+| Problem Solving | Data Structures and Algorithms |
+| Deployment | Docker and application deployment |
 
 ---
 
-## GitHub Statistics
+## GitHub Contributions
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sougatanandi2007-maker&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sougatanandi2007-maker\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sougatanandi2007-maker&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=sougatanandi2007-maker\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" alt="Most Used Languages"/> \</p>
+### Contribution Activity Calendar
 
-\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sougatanandi2007-maker&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sougatanandi2007-maker\&theme=github_dark)" width="100%" alt="GitHub Contribution Summary"/> \</p>
+![GitHub Contribution Calendar](https://contribkit.app/user/sougatanandi2007-maker.svg?palette=github&shape=square&background=%230d1117)
 
-\<p align="center">   \<a href="[https://github.com/sougatanandi2007-maker?tab=repositories](https://github.com/sougatanandi2007-maker?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore Repositories"/>   \</a> \</p>
+*The green squares represent daily GitHub contributions. Darker shades indicate higher contribution activity.*
+
+### Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=sougatanandi2007-maker&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
+
+### Profile Summary
+
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sougatanandi2007-maker&theme=github_dark)
+
+[![Explore My Repositories](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sougatanandi2007-maker?tab=repositories)
 
 ---
 
@@ -158,8 +170,11 @@ An AI-driven mine safety system designed to predict potential hazards, digitally
 
 ## Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/sougatanandi2007-maker](https://github.com/sougatanandi2007-maker)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/sougata-nandi-483b45401](https://www.linkedin.com/in/sougata-nandi-483b45401)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://www.instagram.com/reozaky___sn](https://www.instagram.com/reozaky___sn)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>   \</a>   \<a href="mailto\:sougata.nandi2007\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sougatanandi2007-maker)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sougata-nandi-483b45401)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reozaky___sn)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sougata.nandi2007@gmail.com)
 
 ---
 
-\<p align="center">   \<i>Build with curiosity. Engineer with purpose.\</i> \</p>
+*Build with curiosity. Engineer with purpose.*
